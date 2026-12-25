@@ -87,8 +87,8 @@ ba-offline-study/
 
 ## 开源状态与个人信息
 
-- 本仓库为可直接初始化为 Git 仓库的**本地开源发布包**，附带 `LICENSE`、来源说明、隐私审计脚本和可离线回退的 `git bundle`/`zip`。
-- 当前构建环境没有登录任何远程代码托管账号，也刻意不读取或写入任何个人凭据，因此**没有代替作者向 GitHub/Gitee/GitLab 推送公开远端**。推送到哪里由账号持有人决定；不要为了发布而把令牌写进仓库。
+- 本仓库已公开在 GitHub：[sansei-zako/ba-offline-study](https://github.com/sansei-zako/ba-offline-study)，默认分支为 `main`；附带 `LICENSE`、来源说明、隐私审计脚本，以及由同一提交导出的可离线回退 `git bundle`/`zip`。
+- 仓库只保存脱敏文本。发布者的账号凭据、登录会话、访问令牌和真实设备信息不进入 Git；贡献者也不要为了提交或发布把令牌写进仓库。
 - 所有进入本仓库的源码/脚本都已经过去标识化：私人路径改成参数或占位符，原代理令牌移除，测试截图和日志原文不发布。详见 [docs/07-privacy.md](docs/07-privacy.md)。
 
 ## 贡献
